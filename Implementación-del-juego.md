@@ -10,8 +10,53 @@ ___
   - tiene el movimiento del jugador en los ejes X y Z así como la velocidad en la que se mueve y la fuerza del salto.
 + CamFollow
   - se encargara de seguir al gameobject del player a través del nivel.
-+ Meta
++ Finish
   - contiene un trigger que si el jugador atraviesa mandara un true al GameManager para indicar que ha llegado a la meta.
+```mermaid
+---
+title: DXpp-2
+---
+classDiagram
+    GameManager <|--|> Player : instance
+ 
+    GameManager <|--|> Finish : instance
+    class GameManager{
+        GameManager instance
+        float timeRemaining
+        float positionDeadByFall
+        float gameDuration
+        bool gameOver
+        bool stageOver
+        ConvertSecondsToMinutesAndSeconds()
+        GameEnd()
+        StageEnd()
+        SetGameOver()
+    }
+    class CamFollow{
+        GameObject player
+        GameObject gameOverSprite
+        float endXposition
+        float initialXposition
+        GameObjectPosition()
+
+    }
+    class Finish{
+        OnTriggerEnter2D()
+    }
+    class  Player{
+        float speed 
+        float jumpForce;
+        float horizontal;
+        Vector2 velocity;
+        Rigidbody2D rb;
+        Animator animator;
+        Jump()
+        IsGrounded()
+    }
+
+  
+
+```
 
 ___
 ## Diseño
@@ -34,7 +79,7 @@ ___
   - Se incorpora un ataque para matar al enemigo así y se calcula si el jugador muere o cae al vació manda al GameManager que saque el GameOver.
 + CamFollow
   - se encargara de seguir al gameobject del player a través del nivel.
-+ Meta
++ Finish
   - contiene un trigger que si el jugador atraviesa mandara un true al GameManager para indicar que ha llegado a la meta.
 
 ___
