@@ -1,4 +1,4 @@
-# GDD 0.01
+# Implementación del juego 0.01
 ## indrodución
 Juego de plataformas 2d el objetivo del juego sera llegar a la meta antes que se acabe el tiempo
 ___
@@ -19,7 +19,7 @@ para esta primera versión  el escenario sera una plataforma de 20 unidades y ca
 ## GUI
 en la parte arriba a la derecha saldrá el tiempo restante para llegar a la meta
 
-# GDD 0.02
+# Implementación del juego0.02
 ## indrodución
 Juego de plataformas 2d el objetivo del juego sera llegar a la meta antes que se acabe el tiempo.
 Se incorpora un enemigo que se mueve patrullando una zona
