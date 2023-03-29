@@ -88,4 +88,4 @@ para esta primera versión  el escenario sera una plataforma de 20 unidades y ca
 Se añade un enemigo en el mata el cual patrulla una zona.
 
 ## GUI
-en la parte arriba a la derecha saldrá el tiempo restante para llegar a la meta
+en la parte arriba a la derecha saldrá el tiempo restante para llegar a la meta y el vida.
