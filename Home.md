@@ -1,8 +1,4 @@
+# Bandúa v0.2
 
-## Información
+![image](https://user-images.githubusercontent.com/122915931/230765424-ebdba236-e6f4-4411-b571-905a8972c903.png)
 
-### GDD
-* [GDD](https://github.com/Gommegab/Dxpp-2/wiki/GDD)
-### Implementación del juego
-* [v0.01](https://github.com/Gommegab/Dxpp-2/wiki/Implementaci%C3%B3n-del-juego#implementaci%C3%B3n-del-juego-001)
-* [v0.02](https://github.com/Gommegab/Dxpp-2/wiki/Implementaci%C3%B3n-del-juego#implementaci%C3%B3n-del-juego-002)
