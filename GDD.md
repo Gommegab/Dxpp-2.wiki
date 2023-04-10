@@ -35,6 +35,8 @@ Poñerémonos na pel de Bandúa, a deusa da guerra, durante a súa viaxe en busc
 Pretendeuse, dende a concepción do xogo, que mantivese unha estética _retro_, do estilo de xogos _metroidvania_, polo que a decisión máis clara foi a de **utilizar _assets_ do estilo _pixel art_ tanto para o entorno como para os personaxes**. 
 Por outra banda, pretendeuse tamén, debido á temática, manter unha **ambientación escura e natural**, polo que se utilizou unha paleta cuxo **tono primario é o verde escuro, e o tono de contraste é o seu complementario, o rosa**, para elementos de menú e énfase.
 
+![Paleta de cores](https://we.riseup.net/assets/866918/AdobeColor-color+theme+Captura+de+pantalla+de+2023-03-28+22-25-15.jpeg)
+
 ### Elementos gráficos
 #### Fondo e escenario
 Para o escenario e o fondo de xogo utilízase o paquete de _assets_ creado por _v3x3d_, [_Deep Night_](https://v3x3d.itch.io/deep-night), que se alinea perfectamente cos requerimentos mencionados no anterior apartado. Impleméntase do seguinte xeito: 
