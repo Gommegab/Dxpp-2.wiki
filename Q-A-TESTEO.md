@@ -24,7 +24,7 @@ a veces la animación es la de correr o con la animación de caer.
 - en algunas plataformas pequeñas el personaje se queda atascada con ellas, haciendo que el personaje no se pueda mover ni saltar  y se quede en la animación de correr o caer. este bug se producción cuando se volvía para atrás en las plataformas pequeñas.
 
 
-- el error del raycast afecta directamente a la jugabilidad del juego lo hace completamente injugable ya que no sabes en que momento vas a saltar y quedarte en el borde de una plataforma y no poder moverte
+- el error del raycast afecta directamente a la jugabilidad del juego lo hace frustrante ya que no sabes en que momento vas a saltar y quedarte en el borde de una plataforma y no poder moverte
 
 Solución: en este encontré el problema que lo causa es el siguiente. el raycast esta fuera de plataforma pero el collider del player esta en la plataforma. Ademas de esto el susodicho raycast no esta centrado en el collider 
 
