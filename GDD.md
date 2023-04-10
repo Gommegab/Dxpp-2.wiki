@@ -28,40 +28,30 @@ Poñerémonos na pel de Bandúa, a deusa da guerra, durante a súa viaxe en busc
 - Plataformas en 2D  
   
    
-## Concept Art  
-    
-### Arte 2D
-  
-Os Recursos estan pasados nos seguites assets gratuitos. Todos os dereitos a seus creadores  
+## Apartado audiovisual  
 
-   
-**Protagonista**  
+### Concepto e influencias
 
-<img src="https://img.itch.zone/aW1hZ2UvNzkyNzYzLzQ0NjU4NTAuZ2lm/original/3A0Lwm.gif" alt= “” width="200" height="200">  
-  
-https://luizmelo.itch.io/huntress
+Pretendeuse, dende a concepción do xogo, que mantivese unha estética _retro_, do estilo de xogos _metroidvania_, polo que a decisión máis clara foi a de **utilizar _assets_ do estilo _pixel art_ tanto para o entorno como para os personaxes**. 
+Por outra banda, pretendeuse tamén, debido á temática, manter unha **ambientación escura e natural**, polo que se utilizou unha paleta cuxo **tono primario é o verde escuro, e o tono de contraste é o seu complementario, o rosa**, para elementos de menú e énfase.
 
-   
-**Inimigo**  
-  
-<img src="https://img.itch.zone/aW1hZ2UvNzgzMDYwLzQzODIwMTQuZ2lm/original/O%2BmiB%2F.gif" alt= “” width="200" height="200">
-  
-https://darkpixel-kronovi.itch.io/undead-executioner  
+#### Elementos gráficos
+##### Fondo e escenario
+Para o escenario e o fondo de xogo utilízase o paquete de _assets_ creado por _v3x3d_, [_Deep Night_](https://v3x3d.itch.io/deep-night), que se alinea perfectamente cos requerimentos mencionados no anterior apartado. Impleméntase do seguinte xeito: 
+- Créase un _tileset_ composto por estes gráficos para facer o escenario xogable e os elementos de fondo de primeiro plano e _foreground_. O escenario vaise ampliando progresivamente según os requerimentos de nivel.
+- Por outra banda, créase tamén, a través do _tileset_ mencionado anteriormente, un fondo de noite estrelada, por capas, ao que se lle implementa un sistema _parallax_ e de avance infinito para que se poida utilizar ao longo de todo o percorrido.
+- En canto á iluminación, mantése unha luz lixeiramente baixa e márcanse puntos de iluminación (coincidentes co punto de _checkpoint_) regulares para mellorar a ambientación, así como outro punto de iluminación final para marcar o _tótem_ que define a meta.
 
-  
-**Esceario** 
-   
-<img src="https://img.itch.zone/aW1hZ2UvMzI5NTU2LzI5NjI4OTYucG5n/original/7%2Fz02j.png" alt= “” width="200" height="200">  
-  
-https://v3x3d.itch.io/deep-night  
-   
-   
-   
-**Fondo menú**
-  
-<img src="https://img.itch.zone/aW1hZ2UvMTA4MTkyMC82MjAyNzY0LnBuZw==/original/%2BkZ%2BMP.png" alt= “” width="200" height="200">  
-  
-https://royal-naym.itch.io/dark-nights-wallpaper-pack  
+#### Personaxes
+
+Mantendo a estética escura previamente mencionada, acorde coa temática do xogo, **decidimos que a protagonista teña características de druída, e, acordes á mitoloxía, a o inimigo sexa un esqueleto que lembra á morte**. 
+Os _assets_ escollidos para esto son os creados por _luizmelo_ ([_Huntress_](https://luizmelo.itch.io/huntress)) e _darkpixel-kronovi_ ([_undead executioner_](https://darkpixel-kronovi.itch.io/undead-executioner)) respectivamente
+Á protagonista engádeselle, ademáis, un _shade_ que simula un desvanecemento cando se supera o nivel, no mesmo tono vermello que estructura a linguaxe gráfica do xogo.
+
+ #### Menú
+
+Para o menú escollemos unha imaxe dentro do pack de fondos creado por [_royal-naym_](https://royal-naym.itch.io/dark-nights-wallpaper-pack) cuxa estética e temática resulta suficientemente adecuada. Enriba deste fondo engadimos filtros de cor verde, así como o título do xogo no rosa complementario e as opcións de menú, todo isto con _TextMeshPro_ e a tipografía [_Super Mario Bros.2_](https://www.dafont.com/es/super-mario-bros-2.font?text=00%3A15)
+
   
 
 
