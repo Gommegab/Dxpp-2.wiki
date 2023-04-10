@@ -32,7 +32,7 @@ Poñerémonos na pel de Bandúa, a deusa da guerra, durante a súa viaxe en busc
 
 ### Concepto e influencias
 
-Pretendeuse, dende a concepción do xogo, que mantivese unha estética _retro_, do estilo de xogos _metroidvania_, polo que a decisión máis clara foi a de **utilizar _assets_ do estilo _pixel art_ tanto para o entorno como para os personaxes**. 
+Pretendeuse, dende a concepción do xogo, que mantivese unha estética _retro_, do estilo de xogos _metroidvania_, polo que a decisión máis clara foi a de **utilizar _assets_ do estilo _pixel art_ tanto para o entorno como para as personaxes**. 
 Por outra banda, pretendeuse tamén, debido á temática, manter unha **ambientación escura e natural**, polo que se utilizou unha paleta cuxo **tono primario é o verde escuro, e o tono de contraste é o seu complementario, o rosa**, para elementos de menú e énfase.
 
 ![Paleta de cores](https://we.riseup.net/assets/866918/AdobeColor-color+theme+Captura+de+pantalla+de+2023-03-28+22-25-15.jpeg)
