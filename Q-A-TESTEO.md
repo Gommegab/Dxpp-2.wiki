@@ -3,11 +3,6 @@ en este documento se encuentran todas las mejoras que habría que realizar al ju
 
 ## Mejoras
 
-### Menú
-- en el botón sair no cierra el juego. este botón debe cerrar el juego.
-- el color de la letra en reacción con el fondo de los botones cuesta verlos. sugiero cambio de color de las letras 
-<img src="https://github.com/Gommegab/img/blob/main/1.PNG">
-
 ###  dentro del juego.
 
 - las letras y el hub,no se adaptan bien la resolución de la pantalla a pesar de estar en 16:9. este ya había estos problemas en la versión anterior. y es algo que es bastante importante de arreglarlo, ya que el usuario final podría tener este error.
