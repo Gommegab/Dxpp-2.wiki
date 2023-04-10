@@ -9,6 +9,7 @@ en este documento se encuentran todas las mejoras que habría que realizar al ju
 
 - Los ataques del enemigo son muy rápidas debería de haber un tiempo de espera entre ataque y otro ataque.
 
+- en algunas plataformas es complicado llegar y cuando llegas algunas veces el personaje se desliza de esta y mueres de una maneara demasiado frustrante, se debería añadir un pequeño marguen en el colader de la plataforma para que esto no pase y el usuario final no se sienta frustrado por llegar a la plataforma y resbalarse de esta
 
 
 ## bug
@@ -22,7 +23,6 @@ a veces la animación es la de correr o con la animación de caer.
 
 - en algunas plataformas pequeñas el personaje se queda atascada con ellas, haciendo que el personaje no se pueda mover ni saltar  y se quede en la animación de correr o caer. este bug se producción cuando se volvía para atrás en las plataformas pequeñas.
 
-- en algunas plataformas es complicado llegar y cuando llegas algunas veces el personaje se desliza de esta y mueres de una maneara demasiado frustrante, se debería añadir un pequeño marguen en el colader de la plataforma para que esto no pase y el usuario final no se sienta frustrado por llegar a la plataforma y resbalarse de esta
 
 - el error del raycast afecta directamente a la jugabilidad del juego lo hace completamente injugable ya que no sabes en que momento vas a saltar y quedarte en el borde de una plataforma y no poder moverte
 
